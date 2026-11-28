@@ -29,7 +29,7 @@ class Test_Enqueue extends WP_UnitTestCase {
 		parent::set_up();
 
 		if ( ! wp_style_is( self::STYLE_HANDLE, 'registered' ) ) {
-			wp_register_style( self::STYLE_HANDLE, false, array(), null );
+			wp_register_style( self::STYLE_HANDLE, false, array(), null ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters.MissingVersion -- Placeholder handle without a source.
 			$this->is_handle_registered_by_test = true;
 		}
 
